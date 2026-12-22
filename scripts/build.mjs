@@ -12,6 +12,7 @@ const scenes = {
     const P = await import('./scenes/panels.mjs');
     const out = [
       ['terminal.svg', P.terminal()], ['hermes.svg', P.hermes()], ['footer.svg', P.footer()],
+      ['btn-portfolio.svg', P.button('portfolio')],
       ['btn-linkedin.svg', P.button('linkedin')], ['btn-email.svg', P.button('email')], ['btn-hermes.svg', P.button('hermes')],
       ['h-briefing.svg', P.header('01', 'MISSION BRIEFING', '// who is transmitting', 11)],
       ['h-missions.svg', P.header('02', 'MISSION LOG', '// every world in the system, up close', 12)],

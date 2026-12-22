@@ -146,9 +146,9 @@ export function terminal() {
 
 // ---------------------------------------------------------------- project cards
 export const PROJECTS = [
-  { key: 'vsk', idx: '01', name: 'VoiceSafeKit', tag: 'VOICE SAFETY LAYER', status: 'LIVE', sc: C.green, url: 'https://github.com/MohamadKanso/VoiceSafeKit',
-    desc: 'Privacy and safety layer for voice assistants. Classifies transcripts SAFE / REDACT / REVIEW / BLOCK before an LLM sees them, with in-browser Whisper and PII redaction.',
-    chips: ['Python', 'Whisper.js', 'JavaScript', 'pytest'] },
+  { key: 'vsk', idx: '01', name: 'VoiceSafeKit', tag: 'SPOKEN PRIVATE DETAILS', status: 'LIVE', sc: C.green, url: 'https://github.com/MohamadKanso/VoiceSafeKit',
+    desc: 'Hides card numbers, codes and emails people say out loud before a voice AI sees them. Protects 93% of details on real phone calls. Microsoft Presidio gets 47%.',
+    chips: ['Python', 'PyPI', 'Pipecat', 'LiveKit', 'LiteLLM'] },
   { key: 'cs', idx: '02', name: 'CodeSentry', tag: 'LOCAL AI CODE REVIEW', status: 'LIVE', sc: C.green, url: 'https://github.com/MohamadKanso/CodeSentry',
     desc: 'Local AI code review and auto-fix. Scans whole codebases for bugs and security issues, caches unchanged files, git-aware hooks, patch-based fixes. Zero cloud.',
     chips: ['Ollama', 'React', 'Flask', 'GitHub Actions'] },
@@ -262,6 +262,7 @@ export function button(kind) {
   const W = 420, H = 84;
   const G = new Glyphs('b');
   const conf = {
+    portfolio: { label: 'PORTFOLIO', sub: 'mohamadkanso.github.io', color: C.gold },
     linkedin: { label: 'LINKEDIN', sub: '/in/mohamadkanso', color: '#5ab0ff' },
     email: { label: 'EMAIL', sub: 'kanso1245@gmail.com', color: C.cyan },
     hermes: { label: 'HERMES RECORD', sub: 'open-source commits', color: C.violet },
@@ -271,6 +272,7 @@ export function button(kind) {
   body += `<circle cx="42" cy="42" r="200" fill="url(#bt-gl)"/>`;
   // icon
   body += `<circle cx="42" cy="42" r="22" fill="${conf.color}" fill-opacity=".1" stroke="${conf.color}" stroke-opacity=".6"/>`;
+  if (kind === 'portfolio') body += `<circle cx="42" cy="42" r="11" fill="none" stroke="${conf.color}" stroke-width="1.8"/><path d="M31 42h22M42 31c-7 7-7 15 0 22M42 31c7 7 7 15 0 22" fill="none" stroke="${conf.color}" stroke-width="1.5"/>`;
   if (kind === 'linkedin') body += text('in', { font: 'sg700', size: 21, x: 42, y: 49, anchor: 'middle' }, `fill="${conf.color}"`);
   if (kind === 'email') body += `<path d="M31 34h22v16H31zM31 35l11 8 11-8" fill="none" stroke="${conf.color}" stroke-width="1.8" stroke-linejoin="round"/>`;
   if (kind === 'hermes') body += `<path d="M48 30L34 52M48 30l-4 7M48 30l-7 2" fill="none" stroke="${conf.color}" stroke-width="2" stroke-linecap="round"/><circle cx="33" cy="53" r="3" fill="${conf.color}"/>`;

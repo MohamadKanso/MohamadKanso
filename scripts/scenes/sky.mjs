@@ -93,9 +93,10 @@ export function constellations() {
 const MILESTONES = [
   { f: 0.0, year: '2020', title: 'UKMT SENIOR MATHS CHALLENGE', desc: ['Silver · national mathematics', 'competition'], color: '#9aa3c7', at: 'above', anchor: 'start' },
   { f: 0.2, year: '2023', title: 'COMPUTER VISION CHALLENGE', desc: ['Winner · ranked #1 at City,', 'University of London'], color: '#5ee7ff', at: 'below', anchor: 'start' },
-  { f: 0.43, year: '2024', title: 'FIRST-CLASS DISSERTATION', desc: ['76% · BTC/USD time-series LSTM', 'MSci Data Science'], color: '#ffc46b', at: 'above', anchor: 'end' },
-  { f: 0.61, year: '2025', title: 'COGNIZANT VIBE CHALLENGE', desc: ['Winner · led a 9-person grad', 'team to build DreamSense'], color: '#b79bff', at: 'below', anchor: 'start' },
-  { f: 0.8, year: 'NOW', title: 'SENIOR FORWARD DEPLOYED AI · 7IM', desc: ['Building & governing', 'production AI agents'], color: '#5dffa8', at: 'above', anchor: 'end' },
+  { f: 0.44, year: '2024', title: 'FIRST-CLASS DISSERTATION', desc: ['76% · BTC/USD time-series LSTM', 'MSci Data Science'], color: '#ffc46b', at: 'above', anchor: 'end' },
+  { f: 0.5, year: '2025', title: 'COGNIZANT · AI & ANALYTICS', desc: ['Graduate role · led the team that', 'won the Vibe Coding Challenge'], color: '#b79bff', at: 'below', anchor: 'start' },
+  { f: 0.73, year: '2026', title: 'COGNIZANT IMPACT AWARD', desc: ['Global Account of the Year'], color: '#ff9ad5', at: 'below', anchor: 'start' },
+  { f: 0.82, year: 'NOW', title: 'SENIOR FORWARD DEPLOYED AI · 7IM', desc: ['Building & governing', 'production AI agents'], color: '#5dffa8', at: 'above', anchor: 'end' },
   { f: 1.0, year: 'NEXT', title: 'UNCHARTED', desc: ['The next mission.'], color: '#ffffff', at: 'left', anchor: 'end' },
 ];
 

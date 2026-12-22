@@ -11,9 +11,10 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/mohamadkanso"><img src="./assets/v2/btn-linkedin.svg" width="32%" alt="LinkedIn: /in/mohamadkanso"/></a>
-  <a href="mailto:kanso1245@gmail.com"><img src="./assets/v2/btn-email.svg" width="32%" alt="Email: kanso1245@gmail.com"/></a>
-  <a href="https://mohamadkanso.github.io/hermes-contributions/"><img src="./assets/v2/btn-hermes.svg" width="32%" alt="Hermes Agent contribution record"/></a>
+  <a href="https://mohamadkanso.github.io/"><img src="./assets/v2/btn-portfolio.svg" width="49%" alt="Portfolio: mohamadkanso.github.io"/></a>
+  <a href="https://linkedin.com/in/mohamadkanso"><img src="./assets/v2/btn-linkedin.svg" width="49%" alt="LinkedIn: /in/mohamadkanso"/></a>
+  <a href="mailto:kanso1245@gmail.com"><img src="./assets/v2/btn-email.svg" width="49%" alt="Email: kanso1245@gmail.com"/></a>
+  <a href="https://mohamadkanso.github.io/hermes-contributions/"><img src="./assets/v2/btn-hermes.svg" width="49%" alt="Hermes Agent contribution record"/></a>
 </p>
 
 <p align="center">
@@ -34,6 +35,7 @@ class MohamadKanso:
 
     role     = "Senior Forward Deployed AI Associate"
     company  = "7IM"
+    before   = "Cognizant, Artificial Intelligence & Analytics"
     location = "London, UK"
     degree   = "MSci Data Science, City, University of London (2:1)"
 
@@ -46,6 +48,7 @@ class MohamadKanso:
     }
 
     open_source = {
+        "voicesafekit": "pip install voicesafekit · protects 93% of details on real calls",
         "hermes_agent": "21 authored + 13 co-authored commits on main",
         "record"      : "mohamadkanso.github.io/hermes-contributions",
     }
@@ -54,6 +57,7 @@ class MohamadKanso:
         "40% latency reduction across 50M-record Databricks pipelines",
         "80% cost reduction via a fully local LLM stack vs paid APIs",
         "First-Class dissertation (76%): BTC/USD time-series LSTM",
+        "Cognizant Impact Award 2026: Global Account of the Year",
         "Computer Vision Challenge winner · Cognizant Vibe Challenge winner",
     ]
 
@@ -76,7 +80,7 @@ class MohamadKanso:
 </p>
 
 <p align="center">
-  <a href="https://github.com/MohamadKanso/VoiceSafeKit"><img src="./assets/v2/card-vsk.svg" width="49%" alt="VoiceSafeKit: privacy and safety layer for voice assistants. Live."/></a>
+  <a href="https://github.com/MohamadKanso/VoiceSafeKit"><img src="./assets/v2/card-vsk.svg" width="49%" alt="VoiceSafeKit: hides card numbers, codes and emails people say out loud before a voice AI sees them. Protects 93% of details on real phone calls, Microsoft Presidio 47%. Live."/></a>
   <a href="https://github.com/MohamadKanso/CodeSentry"><img src="./assets/v2/card-cs.svg" width="49%" alt="CodeSentry: local AI code review and auto-fix. Live."/></a>
   <a href="https://github.com/MohamadKanso/MurmurX"><img src="./assets/v2/card-mx.svg" width="49%" alt="MurmurX: fully local voice-first AI pipeline, sub-2s end to end."/></a>
   <a href="https://github.com/MohamadKanso/DreamSense"><img src="./assets/v2/card-ds.svg" width="49%" alt="DreamSense: multi-modal GenAI app, winner of the Cognizant Vibe Coding Challenge 2025."/></a>
@@ -99,7 +103,7 @@ class MohamadKanso:
 </p>
 
 <p align="center">
-  <img src="./assets/v2/trajectory.svg" width="100%" alt="Flight path. 2020: UKMT Senior Maths Challenge silver. 2023: Computer Vision Challenge winner, ranked first at City, University of London. 2024: First-Class dissertation, 76%. 2025: Cognizant Vibe Coding Challenge winner. Now: Senior Forward Deployed AI Associate at 7IM. Next: uncharted."/>
+  <img src="./assets/v2/trajectory.svg" width="100%" alt="Flight path. 2020: UKMT Senior Maths Challenge silver. 2023: Computer Vision Challenge winner, ranked first at City, University of London. 2024: First-Class dissertation, 76%. 2025: joined Cognizant, AI and Analytics, and led the team that won the Vibe Coding Challenge. 2026: Cognizant Impact Award, Global Account of the Year. Now: Senior Forward Deployed AI Associate at 7IM. Next: uncharted."/>
 </p>
 
 <p align="center">
